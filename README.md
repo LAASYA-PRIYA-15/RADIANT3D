@@ -54,3 +54,15 @@ The original AdaptivePMF V1 experiment was trained for 15 epochs on SemanticKITT
 - Best checkpoint: `best_IOU_model.pth`
 
 The original AdaptivePMF V1 implementation was subsequently renamed RADIANT3DNet without changing its model architecture. Therefore, the reported validation results represent the same model implementation under its updated name, RADIANT3D. The original checkpoint and training logs are not included in this repository.
+
+## Original Project and Attribution
+
+This repository is based on the RADIANT3D project:
+https://github.com/vivek24sridhar/RADIANT3D
+
+The original implementation and project materials are credited to their
+respective contributors. The PMF framework and its upstream components
+retain their original copyright and license notices.
+
+Modifications and additional research contributions in this repository
+will be documented separately.
